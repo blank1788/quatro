@@ -1,3 +1,4 @@
+import http from "node:http";
 import { GrammyError, HttpError } from "grammy";
 import { bot } from "./bot";
 import { registerCallbacks } from "./callbacks";
@@ -10,6 +11,12 @@ async function main() {
   registerCallbacks(bot);
 
   console.log("🤖 Starting QUATRO Bot...");
+  await http
+    .createServer((_, res) => {
+      res.writeHead(200);
+      res.end("OK");
+    })
+    .listen(process.env.PORT || 3000);
   await bot.start({
     onStart(botInfo) {
       console.log(`✅ Started as @${botInfo.username}`);
