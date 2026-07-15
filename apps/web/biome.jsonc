@@ -1,0 +1,110 @@
+{
+  //   "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "root": false,
+  "extends": [
+    "ultracite/biome/core",
+    "ultracite/biome/react",
+    "ultracite/biome/next",
+    "../../biome.jsonc"
+  ],
+
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
+  "files": {
+    "ignoreUnknown": true,
+    "includes": [
+      "!node_modules",
+      "!.next",
+      "!dist",
+      "!build",
+      "!components/charts"
+    ]
+  },
+  "css": {
+    "formatter": {
+      "enabled": true
+    }
+  },
+  "javascript": {
+    "formatter": {
+      "enabled": true
+    }
+  },
+
+  "formatter": {
+    "enabled": true,
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineWidth": 120
+  },
+
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended",
+
+      "a11y": {
+        "useSemanticElements": "off",
+        "noNoninteractiveElementInteractions": "off",
+        "useKeyWithClickEvents": "off",
+        "noSvgWithoutTitle": "off",
+        "useButtonType": "warn",
+        "useFocusableInteractive": "warn",
+        "noRedundantRoles": "warn",
+        "noLabelWithoutControl": "warn",
+        "useValidAnchor": "warn",
+        "useAnchorContent": "warn"
+      },
+
+      "style": {
+        "useNamingConvention": "off",
+        "noNonNullAssertion": "off",
+        "useConst": "error",
+        "useImportType": "warn",
+        "useConsistentTypeDefinitions": "off",
+        "noNestedTernary": "off",
+        "useNumericSeparators": "off",
+        "useBlockStatements": "off",
+        "noEnum": "off",
+        "noExportedImports": "off",
+        "noIncrementDecrement": "off",
+        "useDestructuring": "off",
+        "useConsistentMethodSignatures": "off"
+      },
+
+      "correctness": {
+        "noUnusedVariables": "warn",
+        "noUnusedImports": "warn",
+        "useExhaustiveDependencies": "warn",
+        "noNestedComponentDefinitions": "off"
+      },
+
+      "suspicious": {
+        "noExplicitAny": "warn",
+        "noArrayIndexKey": "off",
+        "noDoubleEquals": "warn",
+        "noDocumentCookie": "warn",
+        "noEmptySource": "off",
+        "noShadow": "off",
+        "noEqualsToNull": "off",
+        "noUnnecessaryConditions": "off",
+        "noLeakedRender": "off"
+      },
+      "performance": {
+        "noBarrelFile": "off",
+        "noNamespaceImport": "off",
+        "noJsxPropsBind": "off"
+      },
+      "complexity": {
+        "noRedundantDefaultExport": "off"
+      }
+    },
+    "domains": {
+      "next": "recommended",
+      "react": "recommended"
+    }
+  }
+}

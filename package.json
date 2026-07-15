@@ -1,20 +1,28 @@
 {
-  "name": "my-turborepo",
-  "private": true,
+  "devDependencies": {
+    "@biomejs/biome": "2.5.2",
+    "@types/node": "^26.1.1",
+    "dotenv": "^17.4.2",
+    "husky": "^9.1.7",
+    "tsx": "^4.23.0",
+    "turbo": "^2.10.4",
+    "typescript": "5.9.2",
+    "ultracite": "7.9.3"
+  },
+  "name": "quatro",
   "scripts": {
     "build": "turbo run build",
     "dev": "turbo run dev",
+    "check-types": "turbo run check-types",
+    "dev:web": "turbo dev --filter=@quatro/web",
+    "dev:bot": "turbo dev --filter=@quatro/bot",
+    "test": "pnpm check",
     "check": "ultracite check",
     "fix": "ultracite fix",
-    "check-types": "turbo run check-types"
+    "prepare": "husky"
   },
-  "devDependencies": {
-    "@biomejs/biome": "^2.4.11",
-    "turbo": "^2.10.4",
-    "typescript": "5.9.2",
-    "ultracite": "latest"
-  },
-  "packageManager": "pnpm@9.0.0",
+  "private": true,
+  "packageManager": "pnpm@11.13.0",
   "engines": {
     "node": ">=18"
   }

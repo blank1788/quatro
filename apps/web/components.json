@@ -1,0 +1,34 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "base-nova",
+  "rsc": true,
+  "tsx": true,
+  "tailwind": {
+    "config": "",
+    "css": "app/globals.css",
+    "baseColor": "neutral",
+    "cssVariables": true,
+    "prefix": ""
+  },
+  "iconLibrary": "tabler",
+  "rtl": true,
+  "menuColor": "default-translucent",
+  "menuAccent": "subtle",
+  "aliases": {
+    "components": "@/components",
+    "utils": "@/lib/utils",
+    "ui": "@/components/ui",
+    "lib": "@/lib",
+    "hooks": "@/hooks"
+  },
+  "registries": {
+    "@tailark": "https://tailark.com/r/{name}.json",
+    "@motion-primitives": "https://motion-primitives.com/c/{name}.json",
+    "@diceui": "https://diceui.com/r/{style}/{name}.json",
+    "@loading-ui": "https://loading-ui.com/r/{name}.json",
+    "@shadcnhooks": "https://shadcn-hooks.com/r/{name}.json",
+    "@uitripled": "https://ui.tripled.work/r/{name}.json",
+    "@bklit": "https://ui.bklit.com/r/{name}.json",
+    "@remocn": "https://www.remocn.dev/r/{name}.json"
+  }
+}
